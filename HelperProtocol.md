@@ -1,6 +1,6 @@
 ﻿= HELPER-PROTOCOL =
 
-[uim:doc/HELPER-PROTOCOL](http://uim.googlecode.com/svn/trunk/doc/HELPER-PROTOCOL)より転載
+[uim:doc/HELPER-PROTOCOL](https://github.com/uim/uim/blob/master/doc/HELPER-PROTOCOL)より転載
 
 
 

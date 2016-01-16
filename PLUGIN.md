@@ -1,6 +1,6 @@
 ﻿= PLUGIN =
 
-[uim:doc/PLUGIN](http://uim.googlecode.com/svn/trunk/doc/PLUGIN)より転載
+[uim:doc/PLUGIN](https://github.com/uim/uim/blob/master/doc/PLUGIN)より転載
 
 
 

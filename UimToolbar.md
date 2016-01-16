@@ -96,9 +96,9 @@ wikiページを参照します。
 
 現在のところハードコードされているので、変更するにはソースコードを直接編集する必要があります。<br>
 <br>
-<ul><li><a href='http://uim.googlecode.com/svn/trunk/helper/toolbar-common-gtk.c'>uim:helper/toolbar-common-gtk.c</a>
-</li><li><a href='http://uim.googlecode.com/svn/trunk/qt/toolbar-common-quimhelpertoolbar.cpp'>uim:qt/toolbar-common-quimhelpertoolbar.cpp</a>
-</li><li><a href='http://uim.googlecode.com/svn/trunk/qt4/toolbar/common-quimhelpertoolbar.cpp'>uim:qt4/toolbar/common-quimhelpertoolbar.cpp</a></li></ul>
+<ul><li><a href='https://github.com/uim/uim/blob/master/gtk2/toolbar/common-gtk.c'>uim:gtk2/toolbar/common-gtk.c</a>
+</li><li><a href='https://github.com/uim/uim/blob/master/qt3/toolbar/common-quimhelpertoolbar.cpp'>uim:qt3/toolbar-common-quimhelpertoolbar.cpp</a>
+</li><li><a href='https://github.com/uim/uim/blob/master/qt4/toolbar/common-quimhelpertoolbar.cpp'>uim:qt4/toolbar/common-quimhelpertoolbar.cpp</a></li></ul>
 
 <h3>トレイの高さが32px以下だとアイコンが全部表示されない</h3>
 

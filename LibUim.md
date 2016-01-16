@@ -4,7 +4,7 @@
 
 ## これは何？ ##
 
-uimライブラリ。 1.4.0以降では、Schemeインタープリタ[SigScheme](http://code.google.com/p/sigscheme/)が内蔵されています。
+uimライブラリ。 1.4.0以降では、Schemeインタープリタ[SigScheme](https://github.com/uim/sigscheme)が内蔵されています。
 
 ## 使い方 ##
 

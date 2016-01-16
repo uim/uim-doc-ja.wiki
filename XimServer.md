@@ -1,6 +1,6 @@
 ﻿= XIM サーバ =
 
-[uim:xim/README](http://uim.googlecode.com/svn/trunk/xim/README)より転載
+[uim:xim/README](https://github.com/uim/uim/blob/master/xim/README)より転載
 
 
 

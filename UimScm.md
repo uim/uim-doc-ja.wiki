@@ -1,6 +1,6 @@
 ﻿= uim-scm =
 
-[uim:doc/UIM-SCM](http://uim.googlecode.com/svn/trunk/doc/UIM-SCM)より転載
+[uim:doc/UIM-SCM](https://github.com/uim/uim/blob/master/doc/UIM-SCM)より転載
 
 
 
@@ -156,7 +156,7 @@ The 'protected' stack region can be nested. i.e. uim\_scm\_call\_with\_gc\_ready
 
 uim-scm API では [R5RS](http://www.schemers.org/Documents/Standards/R5RS/) の機能すべてを提供することを目的としない。 Scheme-C アダプタを書くのに本質的なものだけが追加される。 API 関数を追加したくなった場合には、それは頻繁に使うものなのか、 C で書く必要があるのかを考えてほしい。
 
-現在の uim-scm の実装では[SigScheme](http://code.google.com/p/sigscheme/)インタプリタだけが提供されている。 名前空間汚染を避けるため、[SigScheme](http://code.google.com/p/sigscheme/)の関数と変数は公開シンボルを使って リンクするのではなく、static に定義して uim-scm.c に直接includeしてラップしている。uim-scmのAPIが洗練されてきたら、Schemeインタプリタの実装部分はuim-scm-[scheme48](http://s48.org/).cやuim-scm-[gauche](http://www.shiro.dreamhost.com/scheme/gauche/).cのようなものにも 切り換えられるようになるだろう。だが、uim/ 以下の**.[hc](hc.md)や**.scmファイルは依然として様々な点で[SIOD](http://www.cs.indiana.edu/scheme-repository/imp/siod.html)-Specific（と[SigScheme](http://code.google.com/p/sigscheme/)によるエミュレート）の特徴や振舞いに依存している。
+現在の uim-scm の実装では[SigScheme](https://github.com/uim/sigscheme)インタプリタだけが提供されている。 名前空間汚染を避けるため、[SigScheme](https://github.com/uim/sigscheme)の関数と変数は公開シンボルを使って リンクするのではなく、static に定義して uim-scm.c に直接includeしてラップしている。uim-scmのAPIが洗練されてきたら、Schemeインタプリタの実装部分はuim-scm-[scheme48](http://s48.org/).cやuim-scm-[gauche](http://www.shiro.dreamhost.com/scheme/gauche/).cのようなものにも 切り換えられるようになるだろう。だが、uim/ 以下の**.[hc](hc.md)や**.scmファイルは依然として様々な点で[SIOD](http://www.cs.indiana.edu/scheme-repository/imp/siod.html)-Specific（と[SigScheme](https://github.com/uim/sigscheme)によるエミュレート）の特徴や振舞いに依存している。
 
 
 ---
@@ -164,4 +164,4 @@ uim-scm API では [R5RS](http://www.schemers.org/Documents/Standards/R5RS/) の
 
 The uim-scm API is not intended to provide all R5RS features. Only 'core' ones to write Scheme-C adapters should be added. Consider how frequently it will be used, and whether it should be written by C, when you want to add an API function.
 
-Current implemenation of uim-scm only provides the [SigScheme](http://code.google.com/p/sigscheme/) interpreter. To avoid namespace pollution, all [SigScheme](http://code.google.com/p/sigscheme/) functions and variables are defined as static and wrapped into uim-scm.c by direct inclusion rather than linked via public symbols. After elaboration of uim-scm API, the Scheme interpreter implementation can be switched to another one such as uim-scm-scheme48.c or uim-scm-gauche.c. But **.[hc](hc.md) under uim/ and**.scm are still depending on SIOD-specific (and emulated by [SigScheme](http://code.google.com/p/sigscheme/)) features and behaviors in several ways.
+Current implemenation of uim-scm only provides the [SigScheme](https://github.com/uim/sigscheme) interpreter. To avoid namespace pollution, all [SigScheme](https://github.com/uim/sigscheme) functions and variables are defined as static and wrapped into uim-scm.c by direct inclusion rather than linked via public symbols. After elaboration of uim-scm API, the Scheme interpreter implementation can be switched to another one such as uim-scm-scheme48.c or uim-scm-gauche.c. But **.[hc](hc.md) under uim/ and**.scm are still depending on SIOD-specific (and emulated by [SigScheme](https://github.com/uim/sigscheme)) features and behaviors in several ways.

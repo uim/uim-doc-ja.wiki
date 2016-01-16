@@ -67,6 +67,6 @@ On-The-Spotスタイルで入力した場合、候補ウィンドウの位置は
 
 アプリにuimと同じホットキー存在する場合、アプリ側にキーを奪われます。
 
-### [uim:xim/uim-xim.1](http://uim.googlecode.com/svn/trunk/xim/uim-xim.1)のオリジナルはどこにある? ###
+### [uim:xim/uim-xim.1](https://github.com/uim/uim/blob/master/xim/uim-xim.1)のオリジナルはどこにある? ###
 
 http://bugs.debian.org/300487

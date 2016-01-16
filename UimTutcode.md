@@ -108,7 +108,7 @@ tc-2.3.1のインストール時に生成・インストールされるファイ
 
 対話的な部首合成変換時の候補ウィンドウ:
 
-![http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeInteractiveBushu.png](http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeInteractiveBushu.png)
+![UimTutcodeInteractiveBushu.png](UimTutcodeInteractiveBushu.png)
 
 ## 交ぜ書き変換 ##
 
@@ -314,7 +314,7 @@ Ctrl+/で一時的に表示・非表示の切り替えも可能です。
 
 ホームポジションで左手人差し指打鍵時に表示される仮想鍵盤:
 
-![http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeVirtualKeyboardHelp.png](http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeVirtualKeyboardHelp.png)
+![UimTutcodeVirtualKeyboardHelp.png](UimTutcodeVirtualKeyboardHelp.png)
 
 ### 自動ヘルプ表示機能 ###
 
@@ -325,7 +325,7 @@ Ctrl+/で一時的に表示・非表示の切り替えも可能です。
 
 例:交ぜ書き変換で「憂鬱」を確定した場合の自動ヘルプウィンドウ:
 
-![http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeAutoHelp.png](http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeAutoHelp.png)
+![UimTutcodeAutoHelp.png](UimTutcodeAutoHelp.png)
 
 #### 直近に表示した自動ヘルプの再表示 ####
 
@@ -381,31 +381,31 @@ Ctrl+/で一時的に表示・非表示の切り替えも可能です。
 
 補完候補表示:<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeCompletion.png' />
+<img src='UimTutcodeCompletion.png' />
 
 予測入力候補表示(交ぜ書き変換の読み入力中):<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodePrediction.png' />
+<img src='UimTutcodePrediction.png' />
 
 仮想鍵盤上での熟語ガイド表示(0.「火」の入力後に補完):<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeCompletionHi.png' />
+<img src='UimTutcodeCompletionHi.png' />
 
 仮想鍵盤上での熟語ガイド表示(1.補完で表示された熟語ガイドを見て「+蓋」が表示されているキー(QWERTYの場合はa)を打鍵):<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeGuideFull1.png' />
+<img src='UimTutcodeGuideFull1.png' />
 
 仮想鍵盤上での熟語ガイド表示(2.さらに「+蓋」が表示されているキー(QWERTYの場合はv)を打鍵):<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeGuideFull2.png' />
+<img src='UimTutcodeGuideFull2.png' />
 
 熟語ガイドに従って入力する際に一時的に仮想鍵盤を表示する(熟語ガイドのみ)(1'.補完で表示された熟語ガイドを見て「+蓋」が表示されているキー(QWERTYの場合はa)を打鍵):<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeGuideOnly1.png' />
+<img src='UimTutcodeGuideOnly1.png' />
 
 熟語ガイドに従って入力する際に一時的に仮想鍵盤を表示する(熟語ガイドのみ)(2'.さらに「+蓋」が表示されているキー(QWERTYの場合はv)を打鍵):<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeGuideOnly2.png' />
+<img src='UimTutcodeGuideOnly2.png' />
 
 <h2>部首合成変換時の予測入力</h2>
 
@@ -413,7 +413,7 @@ Ctrl+/で一時的に表示・非表示の切り替えも可能です。
 <br>
 部首合成変換時の予測入力候補表示:<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeBushuPrediction.png' />
+<img src='UimTutcodeBushuPrediction.png' />
 
 <h2>記号入力モード</h2>
 
@@ -422,11 +422,11 @@ Ctrl+<code>_</code> で記号入力モードのトグル。<br>
 <br>
 表形式の候補ウィンドウ(記号入力モード):<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeCandwinTblKigou1.png' />
+<img src='UimTutcodeCandwinTblKigou1.png' />
 
 表形式の候補ウィンドウ(記号入力モードの2ページ目):<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeCandwinTblKigou2.png' />
+<img src='UimTutcodeCandwinTblKigou2.png' />
 
 <h2>2ストローク記号入力モード</h2>
 
@@ -437,7 +437,7 @@ Ctrl+<code>_</code> で記号入力モードのトグル。<br>
 <br>
 2ストローク記号入力モード時の仮想鍵盤:<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeKi.png' />
+<img src='UimTutcodeKi.png' />
 
 <h2>漢字コード入力モード</h2>
 
@@ -483,15 +483,15 @@ Ctrl+<code>_</code> で記号入力モードのトグル。<br>
 
 <h2>スクリーンショット</h2>
 
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeCandwin.png' />
+<img src='UimTutcodeCandwin.png' />
 
 候補ウィンドウ。<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodeCandwinTblMaze.png' />
+<img src='UimTutcodeCandwinTblMaze.png' />
 
 表形式の候補ウィンドウ。<br>
 <br>
-<img src='http://uim-doc-ja.googlecode.com/svn/wiki/UimTutcodePseudoTblHelp.png' />
+<img src='UimTutcodePseudoTblHelp.png' />
 
 擬似表形式での自動へルプ表示(uim-el)。<br>
 <br>

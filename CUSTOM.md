@@ -1,6 +1,6 @@
 ﻿= CUSTOM =
 
-[uim:doc/CUSTOM](http://uim.googlecode.com/svn/trunk/doc/CUSTOM)より転載
+[uim:doc/CUSTOM](https://github.com/uim/uim/blob/master/doc/CUSTOM)より転載
 
 
 

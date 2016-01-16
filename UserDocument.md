@@ -8,5 +8,5 @@
   * [FAQ](FaqUim.md)
   * [利用ドキュメント一覧](UsageUim.md)
 
-  * [Official user document](http://code.google.com/p/uim/wiki/OfficialUserDocument)
+  * [Official user document](https://github.com/uim/uim/wiki/OfficialUserDocument)
   * [Uim - Wikibooks](http://en.wikibooks.org/wiki/Uim)

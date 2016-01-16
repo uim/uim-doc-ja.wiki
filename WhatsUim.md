@@ -21,7 +21,7 @@ http://ekato.files.wordpress.com/2009/04/annotation.png?w=450&h=344
 
 ## 謝辞 ##
 
-このソフトウェアは[Google Code](http://code.google.com/)でホスティングされています。
+このソフトウェアは[GitHub](https://github.com)でホスティングされています。
 
 このソフトウェアの一部は[情報処理推進機構（IPA）](http://www.ipa.go.jp/) から資金の援助を受けて開発されました。
 

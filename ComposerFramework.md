@@ -134,7 +134,7 @@ skk-composer   evmap-composer  py-composer   evmap-composer
 
 ### Q. このフレームワークは重いように見えます。使いものになりますか? ###
 
-A. はい、私はそう信じています。メモリ消費はScheme特有のやり方で最小化され ますし、polymorphicメソッドの呼び出しも特別最適にチューンされます。そして、 Kazukiの[SigScheme](http://code.google.com/p/sigscheme/)はさらなる最適化の余地を提供してくれます。
+A. はい、私はそう信じています。メモリ消費はScheme特有のやり方で最小化され ますし、polymorphicメソッドの呼び出しも特別最適にチューンされます。そして、 Kazukiの[SigScheme](https://github.com/uim/sigscheme)はさらなる最適化の余地を提供してくれます。
 
 ### Q. こんな複雑な構造が本当に必要なんですか? ###
 

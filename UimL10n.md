@@ -1,6 +1,6 @@
 ﻿= 翻訳 =
 
-[uim:po/ja.po](http://uim.googlecode.com/svn/trunk/po/ja.po)より転載
+[uim:po/ja.po](https://github.com/uim/uim/blob/master/po/ja.po)より転載
 
 ## 諸規則 ##
 

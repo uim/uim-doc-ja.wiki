@@ -6,7 +6,7 @@
 
 ### リリース版 ###
 
-ソースコードをhttp://code.google.com/p/uim/downloads/list
+ソースコードをhttps://github.com/uim/uim/releases
 からダウンロードしてきます。 これにはコアライブラリ、各種モジュール、ブリッジ、ツール群、アイコンやドキュメントなど一式が同梱されています。
 
 ソースコードをダウンロードしてきたら展開しましょう。
@@ -186,9 +186,9 @@ $ LC_MESSAGES=C ./make-wc.sh --enable-debug --enable-backtrace
 
 ### Notes for Packagers and System Integrators ###
 
-  * The option "--enable-debug" and/or "--enable-backtrace" makes uim (in accurately, underlying [SigScheme](http://code.google.com/p/sigscheme/) interpreter) quite heavy. Please keep them unspecified for normal library
-  * Use the bundled [SigScheme](http://code.google.com/p/sigscheme/), and do not depend on external [SigScheme](http://code.google.com/p/sigscheme/) package. Since the [SigScheme](http://code.google.com/p/sigscheme/) interpreter is completely embedded into libuim without linking to libsscm, and exposing no [SigScheme](http://code.google.com/p/sigscheme/)-specific symbols regardless of environment-dependent symbol exportation control existence such as -export-symbols of libtool or version script of ld, no conflict with libsscm occurs
-  * libuim links to libgcroots although [SigScheme](http://code.google.com/p/sigscheme/) is embedded into libuim. Although libgcroots is also bundled in uim, it should be managed as a separated package since both libsscm and libuim which provided by separated package depends on it. Add '--with-libgcroots=installed' to configure options for uim to disable build and install of the bundled version of libgcroots
+  * The option "--enable-debug" and/or "--enable-backtrace" makes uim (in accurately, underlying [SigScheme](https://github.com/uim/sigscheme) interpreter) quite heavy. Please keep them unspecified for normal library
+  * Use the bundled [SigScheme](https://github.com/uim/sigscheme), and do not depend on external [SigScheme](https://github.com/uim/sigscheme) package. Since the [SigScheme](https://github.com/uim/sigscheme) interpreter is completely embedded into libuim without linking to libsscm, and exposing no [SigScheme](https://github.com/uim/sigscheme)-specific symbols regardless of environment-dependent symbol exportation control existence such as -export-symbols of libtool or version script of ld, no conflict with libsscm occurs
+  * libuim links to libgcroots although [SigScheme](https://github.com/uim/sigscheme) is embedded into libuim. Although libgcroots is also bundled in uim, it should be managed as a separated package since both libsscm and libuim which provided by separated package depends on it. Add '--with-libgcroots=installed' to configure options for uim to disable build and install of the bundled version of libgcroots
   * For uim-m17nlib, the command 'uim-m17nlib-relink-icons' to import icons from m17n-db is provided. Run it when m17n-db has been updated. Whether making the command itself available for users or just use it as post-package-install script is the system integrator's choice
 
 一般ユーザに対しては「uimのtarballをダウンロードして configure && makeするだけ」という方針を守っており、必要な物は全て同梱されています。また、パッケージからインストールする場合でも"install uim-anthy"のような指示だけで適切な依存解決や選択肢の提示が行われる事を期待しています。
@@ -377,7 +377,7 @@ XMODIFIERS=@im=uim ; export XMODIFIERS
   * Fink:: http://pdb.finkproject.org/pdb/package.php/uim
   * [MacPorts](http://www.macports.org/):: http://lapangan.net/darwinports/index.php?PrivatePortfile%2Fuim
   * uim一本で全ての入力:: http://www.d1.dion.ne.jp/~irino/osx/uim.html
-  * [MacUIM](http://macuim.googlecode.com/)
+  * [MacUIM](https://github.com/e-kato/macuim/)
 
 ### Maemo ###
 

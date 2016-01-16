@@ -37,7 +37,7 @@ trunk:: 通常は制限なし。リリース三日前ぐらいからはcは行�
 
 0.4:: a, bのみ。bを行うかどうかは各コミッタで判断。bの判断規準は「迷ったらコミットするな。」逆に、trunkにコミットしたバグ修正は、問題なく適用できる限り0.4にもコミットすること。
 
-了解です。 ただし、API/ABIの変更があった場合には[uim:doc/COMPATIBILITY](http://uim.googlecode.com/svn/trunk/doc/COMPATIBILITY)に記述する事にしましょう。また、ABIの変更(例: [r1309](http://websvn.freedesktop.org/uim?view=rev&revision=1309))は原則として避けるべきです。 たとえそのAPIが使われてなかったとしても。
+了解です。 ただし、API/ABIの変更があった場合には[uim:doc/COMPATIBILITY](https://github.com/uim/uim/blob/master/doc/COMPATIBILITY)に記述する事にしましょう。また、ABIの変更(例: [r1309](http://websvn.freedesktop.org/uim?view=rev&revision=1309))は原則として避けるべきです。 たとえそのAPIが使われてなかったとしても。
 
 r5rs:: 制限なし。trunkへのマージが近付いたらしばらくはバグ修正とtrunkからの同期作業のみ。マージ時期に関しては別途告知を出すこと。branches:: tags::
 
@@ -167,7 +167,7 @@ http://slashdot.jp/~YamaKenZ/journal/314487
 
 http://lists.freedesktop.org/archives/uim/2006-December/001654.html
 
-I saw that you had added an icon for it. But since [uim:pixmaps/](http://uim.googlecode.com/svn/trunk/pixmaps/) directory is intended to be synchronized with the [inputmethod-icons](http://code.google.com/p/inputmethod-icons/) package, please commit all changes to the inputmethod-icons repository first, and then import from it even if such a trivial changes.
+I saw that you had added an icon for it. But since [uim:pixmaps/](https://github.com/uim/uim/tree/master/pixmaps) directory is intended to be synchronized with the [inputmethod-icons](http://code.google.com/p/inputmethod-icons/) package, please commit all changes to the inputmethod-icons repository first, and then import from it even if such a trivial changes.
 
 What I worried about is that complicated tracking of original source and change histories. Making the inputmethod-icons repository primary source (ja: ichigen-ka) simplifies the tracking problem. Please consider it.
 

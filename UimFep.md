@@ -374,7 +374,7 @@ uim-fepはコンソールにおける制約をそのまま受けるため、標�
   * [UimPrime](UimPrime.md)
     * 全角英数入力モードへ移行できない（Ctrl+L）
 
-この問題を回避するには、[UimPref](UimPref.md)などで適当なキーを追加してください。 uim-fepが利用可能なキーは、付属の[uim:fep/README.key](http://uim.googlecode.com/svn/trunk/fep/README.key)に書かれています。 例外としてCtrl+iと共にTabキーを追加することで、Ctrl+iも使えるようになります。
+この問題を回避するには、[UimPref](UimPref.md)などで適当なキーを追加してください。 uim-fepが利用可能なキーは、付属の[uim:fep/README.key](https://github.com/uim/uim/blob/master/fep/README.key)に書かれています。 例外としてCtrl+iと共にTabキーを追加することで、Ctrl+iも使えるようになります。
 
 Alt+F1、Alt+→などが使える端末もあります。
 

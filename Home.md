@@ -1,6 +1,6 @@
 uimの日本語ドキュメントを作成するプロジェクトです。
 
-uimの最新情報はhttp://code.google.com/p/uim/を参照してください。
+uimの最新情報はhttps://github.com/uim/uimを参照してください。
 
 # News #
   * 2012/05/27 : uim 1.8.1 がリリースされました
@@ -23,4 +23,4 @@ uimの最新情報はhttp://code.google.com/p/uim/を参照してください。
 当プロジェクトのIssue trackerを使用してください。
 
 # uimに関するバグを報告するには #
-uimに関するバグを報告する場合は[freedesktop.orgのbugzilla](https://bugs.freedesktop.org/)を使用してください。
+uimに関するバグを報告する場合は[githubのissue](https://github.com/uim/uim/issues)を使用してください。

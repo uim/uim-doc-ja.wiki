@@ -101,11 +101,11 @@ uimのC実装部が複雑になっていることにより、拡張、デザイ�
 
 さらに以下のタスクがuim 1.6またはそれ以降に先送りされた。それは、以下の項目が新たなバグを引き起こす可能性があり、1.5.0で行われた多くのコード整理により引き起こされたバグとの鑑別が難しいためである。
 
-  * それぞれのIMで自前でマルチバイト文字コードを操作することができるようにする（sigscheme-trunkブランチ内にある[multibyte.txt](http://uim.googlecode.com/svn/sigscheme-trunk/doc/multibyte.txt)を参照）
+  * それぞれのIMで自前でマルチバイト文字コードを操作することができるようにする（sigscheme-trunkブランチ内にある[multibyte.txt](https://github.com/uim/sigscheme/blob/master/doc/multibyte.txt)を参照）
   * 文字列を整数ベースで管理しているのをcharオブジェクトに置換する
   * uimのrecordオブジェクトをvectorで扱うようにする
 
-1.5.0で予定されているその他APIの変更点については[uim:doc/COMPATIBILITY](http://uim.googlecode.com/svn/trunk/doc/COMPATIBILITY)を参照のこと。
+1.5.0で予定されているその他APIの変更点については[uim:doc/COMPATIBILITY](https://github.com/uim/uim/blob/master/doc/COMPATIBILITY)を参照のこと。
 
 uim 1.5.0では新たに以下のSchemeの機能が追加される予定である。1.6以降で大改変を行う上で役に立つと思われる。
 
@@ -134,9 +134,9 @@ uim 1.5.0では新たに以下のSchemeの機能が追加される予定であ�
 
 uim 1.5.0で発生するAPI/ABIに互換性が失われること、将来の予測されるであろう変更点について知らせておこうと思う。何かまずいことがあれば教えて欲しい。
 
-[LibUim](LibUim.md) APIの変更に伴うABI非互換については以下のとおり。詳しいことは[uim:doc/COMPATIBILITY](http://uim.googlecode.com/svn/trunk/doc/COMPATIBILITY)を参照して欲しい。
+[LibUim](LibUim.md) APIの変更に伴うABI非互換については以下のとおり。詳しいことは[uim:doc/COMPATIBILITY](https://github.com/uim/uim/blob/master/doc/COMPATIBILITY)を参照して欲しい。
 
-  * http://uim.googlecode.com/svn/trunk/doc/COMPATIBILITY
+  * https://github.com/uim/uim/blob/master/doc/COMPATIBILITY
   * API bug fixes
     * PIDの型を間違っていたのを修正
     * uim\_set\_candidate\_selector\_cb()の戻り値をvoidに変更

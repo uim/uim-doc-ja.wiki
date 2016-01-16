@@ -110,7 +110,7 @@
 
 ### 12月 ###
 
-  * 内蔵SchemeインタープリタをSIODから[SigScheme](http://code.google.com/p/sigscheme/)に変更。
+  * 内蔵SchemeインタープリタをSIODから[SigScheme](https://github.com/uim/sigscheme)に変更。
   * r5rsブランチがtrunkにマージされる。
   * 1.3.0リリース。
   * uim-chewingが開発される。
@@ -161,14 +161,14 @@
 
 ### 7月 ###
 
-  * [SigScheme](http://code.google.com/p/sigscheme/)ベースのuimを開発するツリー、r5rsブランチがつくられる。
+  * [SigScheme](https://github.com/uim/sigscheme)ベースのuimを開発するツリー、r5rsブランチがつくられる。
   * [UimModuleManager](UimModuleManager.md)が登場。
   * [UimEl](UimEl.md)が開発される。
 
 ### 6月 ###
 
   * [UimByeoru](UimByeoru.md)が開発される。
-  * [SigScheme](http://code.google.com/p/sigscheme/)が開発される。
+  * [SigScheme](https://github.com/uim/sigscheme)が開発される。
   * uimの公式ロゴが誕生する。
 
 ### 4月 ###
