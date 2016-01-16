@@ -1,13 +1,14 @@
 uimの日本語ドキュメントを作成するプロジェクトです。
 
-uimの最新情報はhttps://github.com/uim/uimを参照してください。
+uimの最新情報は https://github.com/uim/uim を参照してください。
 
 # News #
-  * 2012/05/27 : uim 1.8.1 がリリースされました
-  * 2012/03/31 : uim 1.8.0 がリリースされました
-  * 2012/03/25 : uim 1.8.0-beta がリリースされました
-  * 2012/03/18 : uim 1.8.0-alpha がリリースされました
-  * 2012/02/26 : uim のリポジトリが Subversion から Git に変更になりました
+  * 2015/03/23 : wiki ページが [GitHub wiki](https://github.com/uim/uim/wiki) に移動しました
+  * 2013/06/30 : uim 1.8.6 がリリースされました
+  * 2013/03/31 : uim 1.8.5 がリリースされました
+  * 2012/12/30 : uim 1.8.4 がリリースされました
+  * 2012/10/28 : issue tracker が [GitHub issues](https://github.com/uim/uim/issues) に移動しました
+  * 2012/10/06 : uim のリポジトリが [GitHub](https://github.com/uim) に移動しました
 
 # ドキュメント #
   * [uim とは](WhatsUim.md)
