@@ -902,11 +902,11 @@ ja-rk-rule-basic))<br>
 (ja-rk-rule-update)<br>
 </code></pre>
 
-<a href='UimSkk.md'>uim-skk</a>では、ja-rk-ruleではなくskk-ja-rk-ruleが使用されるため、<br>
+uim 1.9.9以前の<a href='UimSkk.md'>uim-skk</a>では、ja-rk-ruleではなくskk-ja-rk-ruleが使用されるため、<br>
 上記の設定をした後に、<br>
-<pre><code>(define skk-ja-rk-rule (append ja-rk-rule-basic ja-rk-rule-additional)<br>
+<pre><code>(define skk-ja-rk-rule (append ja-rk-rule-basic ja-rk-rule-additional))<br>
 </code></pre>
-を設定。<br>
+を設定。uim 2.0.0以降では不要。<br>
 <br>
 <br>
 スペースには''ja-space''と''ja-alnum-space''という専用の変数が用意されている。<br>
@@ -969,12 +969,22 @@ ja-direct-rule))<br>
 
 '''これは<a href='UimSkk.md'>UimSkk</a>でのみ有効です。'''<br>
 <br>
+uim 1.9.9以前：<br>
 <pre><code>(require-module "skk")<br>
 (define skk-ja-rk-rule<br>
   (append '(<br>
     ((("z" " "). ())("　" "　" "　"))<br>
     )<br>
   skk-ja-rk-rule))<br>
+</code></pre><br>
+uim 2.0.0以降：<br>
+<pre><code>(require "japanese.scm")<br>
+(define ja-rk-rule-additional<br>
+  (append '(<br>
+    ((("z" " "). ())("　" "　" "　"))<br>
+    )<br>
+  ja-rk-rule-additional))<br>
+(ja-rk-rule-update)<br>
 </code></pre>
 
 <h4>MS-IME風ローマ字配列</h4>
