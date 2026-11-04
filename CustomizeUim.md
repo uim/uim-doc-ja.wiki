@@ -968,16 +968,6 @@ ja-direct-rule))<br>
 <h4>"z SPC"で全角スペースを入力する</h4>
 
 '''これは<a href='UimSkk.md'>UimSkk</a>でのみ有効です。'''<br>
-<br>
-uim 1.9.9以前：<br>
-<pre><code>(require-module "skk")<br>
-(define skk-ja-rk-rule<br>
-  (append '(<br>
-    ((("z" " "). ())("　" "　" "　"))<br>
-    )<br>
-  skk-ja-rk-rule))<br>
-</code></pre><br>
-uim 2.0.0以降：<br>
 <pre><code>(require "japanese.scm")<br>
 (define ja-rk-rule-additional<br>
   (append '(<br>
