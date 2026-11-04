@@ -906,7 +906,7 @@ uim 1.9.9以前の<a href='UimSkk.md'>uim-skk</a>では、ja-rk-ruleではなく
 上記の設定をした後に、<br>
 <pre><code>(define skk-ja-rk-rule (append ja-rk-rule-basic ja-rk-rule-additional))<br>
 </code></pre>
-を設定。uim 2.0.0以降では不要。<br>
+を設定。uim 2.0.0以降では不要で、残っていると警告が出るので削除してください。<br>
 <br>
 <br>
 スペースには''ja-space''と''ja-alnum-space''という専用の変数が用意されている。<br>
